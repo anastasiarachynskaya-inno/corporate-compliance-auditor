@@ -1,3 +1,11 @@
+# AI Corporate Policy & Compliance Auditor
+
+## 🎯 Project Purpose & Business Intent
+
+This enterprise-ready LegalTech application automates regulatory compliance mapping and corporate policy risk auditing. Designed for compliance officers and HR directors, it eliminates manual structural audits by leveraging AI to cross-reference raw policy drafts against global frameworks (GDPR, ISO 27001, and corporate internal governance rules).
+
+The system provides an intuitive split-screen analytical workspace. Upon text submission, the backend evaluates structural risks, computes an immediate compliance rating wheel, flags critical violations with specific article citations, and mounts a context-grounded AI Q&A chatbot allowing users to safely query remediation advice strictly within the context of the uploaded policy framework.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
